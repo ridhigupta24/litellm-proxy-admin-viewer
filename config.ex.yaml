@@ -1,0 +1,15 @@
+model_list:
+  - model_name: gpt-3.5-turbo
+    litellm_params:
+      model: openai/gpt-3.5-turbo
+      api_key: sk-dummy
+
+  - model_name: openrouter-model
+    litellm_params:
+      model: openrouter/openrouter/free
+      api_key: sk-or-v1-YOUR_OPENROUTER_KEY_HERE
+
+general_settings:
+  master_key: sk-YOUR-MASTER-KEY
+  database_url: "postgresql://USER:PASSWORD@HOST:5432/litellm"
+  custom_auth: custom_auth.user_api_key_auth
